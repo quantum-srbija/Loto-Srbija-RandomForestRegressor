@@ -57,8 +57,8 @@ random.seed(SEED)
 # ============================================================
 # Konfiguracija
 # ============================================================
-CSV_PATH    = "/Users/4c/Desktop/GHQ/data/loto7_4622_k42.csv"
-OUT_TXT     = "/Users/4c/Desktop/GHQ/KvantniRegresor/2_RFR_predikcija.txt"
+CSV_PATH    = "/loto7_4622_k42.csv"
+OUT_TXT     = "/2_RFR_predikcija.txt"
 N_MIN, N_MAX = 1, 39
 K           = 7
 LAG         = 5
